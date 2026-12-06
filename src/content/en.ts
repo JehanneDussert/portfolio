@@ -114,6 +114,7 @@ const en: Content = {
       { label: 'Code', href: 'https://github.com/JehanneDussert/govllm', primary: true },
       { label: 'Preprint', href: 'https://arxiv.org/abs/2605.24737' },
       { label: 'Dataset', href: 'https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus' },
+      { label: 'Cite', href: 'https://doi.org/10.5281/zenodo.24903179' },
     ],
     videoLabel: "Excerpt from Parlez-moi d'IA n°106, in French, subtitled",
   },
