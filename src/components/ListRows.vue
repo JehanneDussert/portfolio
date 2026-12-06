@@ -25,6 +25,9 @@
         </span>
         <span class="year">{{ item.year }}</span>
       </component>
+      <RouterLink v-if="item.related" :to="item.related.href" class="related">
+        {{ item.related.label }}&nbsp;<span aria-hidden="true">→</span>
+      </RouterLink>
     </li>
   </ul>
 </template>
@@ -107,6 +110,14 @@ const { t } = usePage()
   .photo { max-width: 200px; }
   .points { order: -1; }
 }
+.related {
+  display: inline-block;
+  margin: -6px 0 18px;
+  font-size: 14px;
+  color: var(--dim);
+}
+.related:hover,
+.related:focus-visible { color: var(--fg); }
 .arrow {
   display: inline-block;
   color: var(--ring);

@@ -43,7 +43,13 @@
     <ul class="also">
       <li v-for="row in sheet.also" :key="row.key">
         <span class="key">{{ row.key }}</span>
-        <span class="txt">{{ row.text }}</span>
+        <RouterLink v-if="row.href?.startsWith('/')" :to="row.href" class="txt link">
+          {{ row.text }}&nbsp;<span class="arrow" aria-hidden="true">→</span>
+        </RouterLink>
+        <a v-else-if="row.href" :href="row.href" target="_blank" rel="noopener" class="txt link">
+          {{ row.text }}&nbsp;<span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> {{ t.ui.newTab }}</span>
+        </a>
+        <span v-else class="txt">{{ row.text }}</span>
       </li>
     </ul>
 
@@ -153,6 +159,10 @@ const { t } = usePage()
   font-size: 16px;
   color: var(--mute);
 }
+.txt.link .arrow { color: var(--ring); display: inline-block; transition: transform .3s var(--ease-out); }
+.txt.link:hover { color: var(--fg); }
+.txt.link:hover .arrow,
+.txt.link:focus-visible .arrow { transform: translateX(2px); }
 
 .buttons {
   display: flex;
