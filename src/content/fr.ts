@@ -1,4 +1,5 @@
 import type { Content } from './types'
+import { GOVLLM_STARS } from '@/data/site'
 
 // French typography: a no-break space ( ) before : ; ? % and inside « ».
 
@@ -99,6 +100,14 @@ const fr: Content = {
     also: [
       { key: 'OECD.AI', text: 'référencé dans le catalogue d’outils et de métriques de l’OCDE, juin 2026' },
       { key: 'arXiv', text: 'prépublication « Who judges the judges? », mai 2026' },
+      ...(GOVLLM_STARS
+        ? [{ key: `${GOVLLM_STARS} ★`, text: 'étoiles sur GitHub', href: 'https://github.com/JehanneDussert/govllm' }]
+        : []),
+      {
+        key: 'Hacktivate AI',
+        text: 'guides de policy-as-code et passeport européen des agents, proposés par la track que j’ai animée, déc. 2026',
+        href: '/fr/interventions',
+      },
     ],
     buttons: [
       { label: 'Code', href: 'https://github.com/JehanneDussert/govllm', primary: true },
@@ -178,6 +187,7 @@ const fr: Content = {
         alt: 'Jehanne Dussert pendant la session de la track Agentic AI Governance à Hacktivate AI 2.0',
         credit: 'Photo : Hacktivate AI',
       },
+      related: { label: 'Projet lié : GovLLM', href: '/fr/govllm' },
     },
     {
       title: 'Gouverner l’IA agentique à l’échelle',
@@ -200,7 +210,7 @@ const fr: Content = {
     },
     {
       title: 'Hacktivate AI',
-      subtitle: 'Organisé par OpenAI · intervenante invitée · Bruxelles',
+      subtitle: 'Organisé par OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
       year: '23 sept. 2025',
       href: 'https://events.openai.com/hacktivateai/',
     },
