@@ -156,7 +156,7 @@ const en: Content = {
       subtitle: 'DINUM, the French government’s digital agency',
       year: '2023–24',
       description:
-        'Developer on Albert, the French government’s generative AI, through to its pilot with 3,000 users; shortlisted for the Victoires des acteurs publics 2024.',
+        'Developer on Albert, the French government’s generative AI, through to its pilot with 3,000 users.',
     },
     {
       title: 'Lead 3D Developer',
