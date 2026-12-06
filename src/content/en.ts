@@ -208,7 +208,7 @@ const en: Content = {
     },
     {
       title: 'Hacktivate AI',
-      subtitle: 'Organised by OpenAI · invited speaker · Brussels',
+      subtitle: 'Organised by OpenAI · participant, pitched my team’s proposals · Brussels',
       year: '23 Sep 2025',
       href: 'https://events.openai.com/hacktivateai/',
     },
