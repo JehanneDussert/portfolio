@@ -35,6 +35,8 @@ const fr: Content = {
       { label: 'Email', href: 'mailto:research.jehannedussert@gmail.com' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jehanne-dussert' },
       { label: 'GitHub', href: 'https://github.com/JehanneDussert' },
+      { label: 'Scholar', href: 'https://scholar.google.com/citations?user=GnSxh78AAAAJ' },
+      { label: 'ORCID', href: 'https://orcid.org/0009-0008-3247-2180' },
     ],
   },
   sections: {
@@ -130,7 +132,7 @@ const fr: Content = {
       subtitle: 'DGFiP (Direction générale des Finances publiques)',
       year: '2024–26',
       description:
-        'A piloté la doctrine nationale d’usage de l’IA et mis en production des systèmes LLM pour plus de 95 000 utilisateurs ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
+        'A piloté la doctrine nationale d’usage de l’IA, qui couvre 93 000 agents, et un pilote d’IA générative souveraine auprès de 3 000 utilisateurs ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
     },
     {
       title: 'Experte évaluatrice',
@@ -156,7 +158,7 @@ const fr: Content = {
       subtitle: 'DINUM (Direction interministérielle du numérique)',
       year: '2023–24',
       description:
-        'Développeuse sur Albert, l’IA générative de l’État, jusqu’à son lancement ; pré-sélection aux Victoires des acteurs publics 2024.',
+        'Développeuse sur Albert, l’IA générative de l’État, jusqu’à son pilote auprès de 3 000 utilisateurs ; pré-sélection aux Victoires des acteurs publics 2024.',
     },
     {
       title: 'Lead développeuse 3D',

@@ -33,6 +33,8 @@ const en: Content = {
       { label: 'Email', href: 'mailto:research.jehannedussert@gmail.com' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jehanne-dussert' },
       { label: 'GitHub', href: 'https://github.com/JehanneDussert' },
+      { label: 'Scholar', href: 'https://scholar.google.com/citations?user=GnSxh78AAAAJ' },
+      { label: 'ORCID', href: 'https://orcid.org/0009-0008-3247-2180' },
     ],
   },
   sections: {
@@ -128,7 +130,7 @@ const en: Content = {
       subtitle: 'DGFiP, France’s public finance and tax administration',
       year: '2024–26',
       description:
-        'Led the national AI usage doctrine and shipped LLM systems to more than 95,000 users; represented France in the EU Fiscalis working group on generative AI.',
+        'Led the national AI usage doctrine, covering 93,000 staff, and ran a sovereign generative AI pilot with 3,000 users; represented France in the EU Fiscalis working group on generative AI.',
     },
     {
       title: 'Expert Evaluator',
@@ -154,7 +156,7 @@ const en: Content = {
       subtitle: 'DINUM, the French government’s digital agency',
       year: '2023–24',
       description:
-        'Developer on Albert, the French government’s generative AI, through to its launch; shortlisted for the Victoires des acteurs publics 2024.',
+        'Developer on Albert, the French government’s generative AI, through to its pilot with 3,000 users; shortlisted for the Victoires des acteurs publics 2024.',
     },
     {
       title: 'Lead 3D Developer',
