@@ -139,7 +139,18 @@ const personLd = {
   name: 'Jehanne Dussert',
   jobTitle: 'Group AI Governance Lead',
   worksFor: { '@type': 'Organization', name: 'AXA Group Operations' },
-  sameAs: ['https://www.linkedin.com/in/jehanne-dussert', 'https://github.com/JehanneDussert'],
+  description:
+    'Trained in law and computer science. Group AI Governance Lead at AXA Group Operations; author of GovLLM, an open-source runtime governance framework for LLMs.',
+  identifier: { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0009-0008-3247-2180' },
+  knowsAbout: ['AI governance', 'Policy-as-code', 'Agentic AI', 'EU AI Act', 'LLM evaluation', 'Cyberjustice'],
+  sameAs: [
+    'https://orcid.org/0009-0008-3247-2180',
+    'https://scholar.google.com/citations?user=GnSxh78AAAAJ',
+    'https://www.linkedin.com/in/jehanne-dussert',
+    'https://github.com/JehanneDussert',
+    'https://huggingface.co/JehanneDussert',
+    'https://www.alphaxiv.org/@jehanne-dussert',
+  ],
   alumniOf: [
     { '@type': 'EducationalOrganization', name: 'École 42' },
     { '@type': 'CollegeOrUniversity', name: 'Université de Strasbourg' },
