@@ -14,6 +14,8 @@ export interface Button extends Link {
 export interface AlsoRow {
   key: string
   text: string
+  /** Internal path (/talks) or external URL */
+  href?: string
 }
 
 export interface ListItem {
@@ -30,6 +32,8 @@ export interface ListItem {
   points?: string[]
   /** Event photo, shown next to the points (below them on phones) */
   image?: { src: string; alt: string; credit?: string }
+  /** Link to a related page of the site, shown under the row */
+  related?: Link
 }
 
 export interface Fact {

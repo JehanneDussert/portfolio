@@ -41,3 +41,4 @@ export const govllmVideo = {
 
 /** Day of the build (YYYY-MM-DD): dated talks on or after it are listed as upcoming. */
 export const BUILD_DATE: string = __BUILD_DATE__
+export const GOVLLM_STARS: number | null = __GOVLLM_STARS__

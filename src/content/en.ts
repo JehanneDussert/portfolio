@@ -1,4 +1,5 @@
 import type { Content } from './types'
+import { GOVLLM_STARS } from '@/data/site'
 
 const en: Content = {
   lang: 'en',
@@ -97,6 +98,14 @@ const en: Content = {
     also: [
       { key: 'OECD.AI', text: 'listed in the Catalogue of Tools and Metrics, June 2026' },
       { key: 'arXiv', text: 'preprint “Who judges the judges?”, May 2026' },
+      ...(GOVLLM_STARS
+        ? [{ key: `${GOVLLM_STARS} ★`, text: 'stars on GitHub', href: 'https://github.com/JehanneDussert/govllm' }]
+        : []),
+      {
+        key: 'Hacktivate AI',
+        text: 'policy-as-code guidance and a European Agent Passport, proposed by the track I captained, Dec 2026',
+        href: '/talks',
+      },
     ],
     buttons: [
       { label: 'Code', href: 'https://github.com/JehanneDussert/govllm', primary: true },
@@ -176,6 +185,7 @@ const en: Content = {
         alt: 'Jehanne Dussert during the Agentic AI Governance track session at Hacktivate AI 2.0',
         credit: 'Photo: Hacktivate AI',
       },
+      related: { label: 'Related project: GovLLM', href: '/govllm' },
     },
     {
       title: 'Governing agentic AI at scale',
