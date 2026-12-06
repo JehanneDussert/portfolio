@@ -156,8 +156,8 @@ const en: Content = {
         'Developer on Albert, the French government’s generative AI, through to its launch; shortlisted for the Victoires des acteurs publics 2024.',
     },
     {
-      title: 'Government Innovation Fellow',
-      subtitle: 'EIG (Entrepreneurs d’intérêt général), the French government’s tech fellowship',
+      title: 'Lead 3D Developer',
+      subtitle: 'French Ministry of the Interior · Government Innovation Fellow, EIG (the French government’s tech fellowship)',
       year: '2022–23',
       description:
         'Designed TwinCity, a synthetic Paris for testing bias in computer vision; led a team of three and wrote the project’s governance protocol.',

@@ -12,14 +12,14 @@ export interface Section {
   slug: Record<Lang, string>
 }
 
-export const SITE_URL = 'https://jehannedussert.com'
+export const SITE_URL = 'https://www.jehannedussert.com'
 /** The first one is the default language, served at the root. */
 export const LANGS: Lang[] = ['en', 'fr']
 export const DEFAULT_LANG: Lang = 'en'
 
 export const sections: Section[] = [
-  { key: 'underlaid', color: '#FF3E9A', ink: '#D1006F', slug: { en: 'underlaid', fr: 'underlaid' } },
   { key: 'govllm', color: '#4C8DFF', ink: '#2A66D6', slug: { en: 'govllm', fr: 'govllm' } },
+  { key: 'underlaid', color: '#FF3E9A', ink: '#D1006F', slug: { en: 'underlaid', fr: 'underlaid' } },
   { key: 'path', color: '#FF8A1F', ink: '#A85200', slug: { en: 'path', fr: 'parcours' } },
   { key: 'talks', color: '#20C98B', ink: '#087F56', slug: { en: 'talks', fr: 'interventions' } },
 ]
@@ -40,5 +40,7 @@ export const govllmVideo = {
 }
 
 /** Day of the build (YYYY-MM-DD): dated talks on or after it are listed as upcoming. */
-export const BUILD_DATE: string = __BUILD_DATE__
-export const GOVLLM_STARS: number | null = __GOVLLM_STARS__
+// Guarded so vite.config.ts can import this module (the constants are only defined in the bundle).
+export const BUILD_DATE: string =
+  typeof __BUILD_DATE__ === 'string' ? __BUILD_DATE__ : new Date().toISOString().slice(0, 10)
+export const GOVLLM_STARS: number | null = typeof __GOVLLM_STARS__ === 'number' ? __GOVLLM_STARS__ : null
