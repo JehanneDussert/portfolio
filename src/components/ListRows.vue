@@ -13,6 +13,15 @@
           </span>
           <span class="sub">{{ item.subtitle }}</span>
           <span v-if="item.description" class="desc">{{ item.description }}</span>
+          <span v-if="item.points?.length || item.image" class="feature">
+            <span v-if="item.image" class="photo">
+              <img :src="item.image.src" :alt="item.image.alt" width="600" height="750" loading="lazy" decoding="async" />
+              <span v-if="item.image.credit" class="credit">{{ item.image.credit }}</span>
+            </span>
+            <span v-if="item.points?.length" class="points" role="list">
+              <span v-for="p in item.points" :key="p" class="point" role="listitem">{{ p }}</span>
+            </span>
+          </span>
         </span>
         <span class="year">{{ item.year }}</span>
       </component>
@@ -57,6 +66,46 @@ const { t } = usePage()
   font-size: 15px;
   line-height: 1.6;
   color: var(--mute);
+}
+.feature {
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 16px;
+}
+.feature:not(:has(.photo)) { grid-template-columns: 1fr; }
+.photo { display: grid; gap: 6px; }
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.credit { font-size: 12px; color: var(--dim); }
+.points { display: grid; gap: 8px; max-width: 520px; }
+.point {
+  position: relative;
+  padding-left: 16px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--mute);
+}
+.point::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .75em;
+  width: 6px;
+  height: 1px;
+  background: var(--dim);
+}
+@media (max-width: 600px) {
+  .feature { grid-template-columns: 1fr; }
+  .photo { max-width: 200px; }
+  .points { order: -1; }
 }
 .arrow {
   display: inline-block;

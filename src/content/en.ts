@@ -166,6 +166,16 @@ const en: Content = {
       year: '1 Dec 2026',
       date: '2026-12-01',
       href: 'https://events.openai.com/hacktivateai/',
+      points: [
+        'Clear roles across model provider, agent provider, user and counterparty',
+        'Policy-as-code guidance, so compliance runs at the speed of the agent',
+        'A European Agent Passport, to trace every agent action back to who is accountable',
+      ],
+      image: {
+        src: '/media/hacktivate-2026.webp',
+        alt: 'Jehanne Dussert during the Agentic AI Governance track session at Hacktivate AI 2.0',
+        credit: 'Photo: Hacktivate AI',
+      },
     },
     {
       title: 'Governing agentic AI at scale',

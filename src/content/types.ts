@@ -26,6 +26,10 @@ export interface ListItem {
   href?: string
   /** ISO date (YYYY-MM-DD); from the day of the build on, the item is listed as upcoming */
   date?: string
+  /** Short outcomes, shown as a list under the subtitle */
+  points?: string[]
+  /** Event photo, shown next to the points (below them on phones) */
+  image?: { src: string; alt: string; credit?: string }
 }
 
 export interface Fact {
