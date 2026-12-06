@@ -99,6 +99,7 @@ const fr: Content = {
       'Gouvernance dès la conception : chaque cas d’usage reçoit un profil écrit en code, jusqu’à 14 critères rattachés à l’AI Act, au RGPD et aux exigences de l’ANSSI. De petits modèles locaux évaluent chaque réponse au regard de ce profil, et chaque requête part vers le modèle qui en respecte les règles.',
     also: [
       { key: 'OECD.AI', text: 'référencé dans le catalogue d’outils et de métriques de l’OCDE, juin 2026' },
+      { key: 'Interoperable Europe', text: 'mis en avant dans la collection EUPL de la Commission européenne, juin 2026', href: 'https://interoperable-europe.ec.europa.eu/node/734444' },
       { key: 'arXiv', text: 'prépublication « Who judges the judges? », mai 2026' },
       ...(GOVLLM_STARS
         ? [{ key: `${GOVLLM_STARS} ★`, text: 'étoiles sur GitHub', href: 'https://github.com/JehanneDussert/govllm' }]
