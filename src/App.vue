@@ -150,6 +150,7 @@ const personLd = {
     'https://github.com/JehanneDussert',
     'https://huggingface.co/JehanneDussert',
     'https://www.alphaxiv.org/@jehanne-dussert',
+    'https://www.wikidata.org/wiki/Q142398916',
   ],
   alumniOf: [
     { '@type': 'EducationalOrganization', name: 'École 42' },
