@@ -158,8 +158,8 @@ const fr: Content = {
         'Développeuse sur Albert, l’IA générative de l’État, jusqu’à son lancement ; pré-sélection aux Victoires des acteurs publics 2024.',
     },
     {
-      title: 'Entrepreneuse d’intérêt général',
-      subtitle: 'programme EIG',
+      title: 'Lead développeuse 3D',
+      subtitle: 'Ministère de l’Intérieur · Entrepreneuse d’intérêt général (programme EIG)',
       year: '2022–23',
       description:
         'A conçu TwinCity, un Paris synthétique pour tester les biais de la vision par ordinateur ; a dirigé une équipe de 3 et rédigé le protocole de gouvernance du projet.',

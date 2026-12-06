@@ -43,6 +43,8 @@ which Vercel serves before the SPA rewrite in `vercel.json`.
 Old URLs (French pages at the root, English pages under `/en`, the removed Commitments page) are listed in
 `src/data/redirects.ts` and answered with a 301 by the `redirects` in `vercel.json`: keep both lists in step.
 
+`sitemap.xml` is written into `dist/` at the end of each build (`vite.config.ts`), dated the day of the build.
+
 Talks with a `date` (ISO) on or after the day of the build are listed under "Upcoming": rebuild the site
 after an event for it to move to the main list.
 
