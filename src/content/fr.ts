@@ -158,7 +158,7 @@ const fr: Content = {
       subtitle: 'DINUM (Direction interministérielle du numérique)',
       year: '2023–24',
       description:
-        'Développeuse sur Albert, l’IA générative de l’État, jusqu’à son pilote auprès de 3 000 utilisateurs ; pré-sélection aux Victoires des acteurs publics 2024.',
+        'Développeuse sur Albert, l’IA générative de l’État, jusqu’à son pilote auprès de 3 000 utilisateurs.',
     },
     {
       title: 'Lead développeuse 3D',
