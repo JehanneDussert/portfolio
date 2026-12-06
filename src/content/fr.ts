@@ -100,7 +100,7 @@ const fr: Content = {
     also: [
       { key: 'OECD.AI', text: 'référencé dans le catalogue d’outils et de métriques de l’OCDE, juin 2026', href: 'https://oecd.ai/en/catalogue/tools/govllm' },
       { key: 'Interoperable Europe', text: 'mis en avant dans la collection EUPL de la Commission européenne, juin 2026', href: 'https://interoperable-europe.ec.europa.eu/node/734444' },
-      { key: 'arXiv', text: 'prépublication « Who judges the judges? », mai 2026' },
+      { key: 'arXiv', text: 'prépublication « Who judges the judges? », mai 2026', href: 'https://arxiv.org/abs/2605.24737' },
       ...(GOVLLM_STARS
         ? [{ key: `${GOVLLM_STARS} ★`, text: 'étoiles sur GitHub', href: 'https://github.com/JehanneDussert/govllm' }]
         : []),
