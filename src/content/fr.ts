@@ -168,6 +168,16 @@ const fr: Content = {
       year: '1er déc. 2026',
       date: '2026-12-01',
       href: 'https://events.openai.com/hacktivateai/',
+      points: [
+        'Des rôles clairs entre fournisseur du modèle, fournisseur de l’agent, utilisateur et contrepartie',
+        'Des guides de policy-as-code, pour une conformité à la vitesse de l’agent',
+        'Un passeport européen des agents, pour remonter de chaque action à son responsable',
+      ],
+      image: {
+        src: '/media/hacktivate-2026.webp',
+        alt: 'Jehanne Dussert pendant la session de la track Agentic AI Governance à Hacktivate AI 2.0',
+        credit: 'Photo : Hacktivate AI',
+      },
     },
     {
       title: 'Gouverner l’IA agentique à l’échelle',
