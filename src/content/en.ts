@@ -96,7 +96,7 @@ const en: Content = {
     approach:
       'Governance by design: each use case gets a profile written as code, up to 14 criteria mapped to the AI Act, GDPR and ANSSI. Small local models judge every output against it, and each request goes to the model that meets its rules.',
     also: [
-      { key: 'OECD.AI', text: 'listed in the Catalogue of Tools and Metrics, June 2026' },
+      { key: 'OECD.AI', text: 'listed in the Catalogue of Tools and Metrics, June 2026', href: 'https://oecd.ai/en/catalogue/tools/govllm' },
       { key: 'Interoperable Europe', text: 'featured in the European Commission’s EUPL collection, June 2026', href: 'https://interoperable-europe.ec.europa.eu/node/734444' },
       { key: 'arXiv', text: 'preprint “Who judges the judges?”, May 2026' },
       ...(GOVLLM_STARS
