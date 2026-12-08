@@ -214,9 +214,15 @@ const fr: Content = {
     },
     {
       title: 'Hacktivate AI',
-      subtitle: 'Organisé par OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
+      subtitle: 'Allied for Startups et OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
       year: '23 sept. 2025',
       href: 'https://events.openai.com/hacktivateai/',
+    },
+    {
+      title: 'IA Week : l’IA juridique au service des professionnels du droit et des étudiants',
+      subtitle: 'Intervention · Faculté de droit de Grenoble, Université Grenoble Alpes',
+      year: 'sept. 2025',
+      href: 'https://crj.univ-grenoble-alpes.fr/sites/default/files/Mediatheque/Programme-IA-WEEK-version15juillet2025.pdf',
     },
     {
       title: 'Premier rapport sur l’IA dans la justice',
