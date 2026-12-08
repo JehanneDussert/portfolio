@@ -1,5 +1,5 @@
 import type { Content } from './types'
-import { GOVLLM_STARS } from '@/data/site'
+import { GOVLLM_STARS } from '../data/site'
 
 const en: Content = {
   lang: 'en',
@@ -131,7 +131,7 @@ const en: Content = {
       subtitle: 'DGFiP, France’s public finance and tax administration',
       year: '2024–26',
       description:
-        'Led the national AI usage doctrine, covering 93,000 staff, and ran a sovereign generative AI pilot with 3,000 users; represented France in the EU Fiscalis working group on generative AI.',
+        'Tech lead for generative AI: built and deployed LLMs on in-house sovereign infrastructure, piloted with 3,000 users. Also led the national AI usage doctrine, covering 93,000 staff, with security, legal and business teams; represented France in the EU Fiscalis working group on generative AI.',
     },
     {
       title: 'Expert Evaluator',
@@ -212,9 +212,15 @@ const en: Content = {
     },
     {
       title: 'Hacktivate AI',
-      subtitle: 'Organised by OpenAI · participant, pitched my team’s proposals · Brussels',
+      subtitle: 'Allied for Startups and OpenAI · participant, pitched my team’s proposals · Brussels',
       year: '23 Sep 2025',
       href: 'https://events.openai.com/hacktivateai/',
+    },
+    {
+      title: 'AI Week: legal AI for legal professionals and students',
+      subtitle: 'Talk · Grenoble Faculty of Law, Université Grenoble Alpes',
+      year: 'Sep 2025',
+      href: 'https://droit.univ-grenoble-alpes.fr/en/faculty/news/in-the-spotlight/retour-sur-l-ia-week-1642965.kjsp',
     },
     {
       title: 'First report on AI in the judiciary',

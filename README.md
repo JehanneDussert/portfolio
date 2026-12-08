@@ -44,6 +44,8 @@ Old URLs (French pages at the root, English pages under `/en`, the removed Commi
 `src/data/redirects.ts` and answered with a 301 by the `redirects` in `vercel.json`: keep both lists in step.
 
 `sitemap.xml` is written into `dist/` at the end of each build (`vite.config.ts`), dated the day of the build.
+`llms.txt` ([llmstxt.org](https://llmstxt.org)) is written there too: the whole site as Markdown, built from `src/content/en.ts`,
+for AI assistants that read one file rather than following links.
 
 Talks with a `date` (ISO) on or after the day of the build are listed under "Upcoming": rebuild the site
 after an event for it to move to the main list.

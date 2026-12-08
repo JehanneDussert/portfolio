@@ -133,7 +133,7 @@ const fr: Content = {
       subtitle: 'DGFiP (Direction générale des Finances publiques)',
       year: '2024–26',
       description:
-        'A piloté la doctrine nationale d’usage de l’IA, qui couvre 93 000 agents, et un pilote d’IA générative souveraine auprès de 3 000 utilisateurs ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
+        'Tech lead IA générative : développement et déploiement de LLM sur une infrastructure souveraine interne, pilotés auprès de 3 000 utilisateurs. A aussi piloté la doctrine nationale d’usage de l’IA, qui couvre 93 000 agents, avec les métiers, la sécurité et le juridique ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
     },
     {
       title: 'Experte évaluatrice',
@@ -214,9 +214,15 @@ const fr: Content = {
     },
     {
       title: 'Hacktivate AI',
-      subtitle: 'Organisé par OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
+      subtitle: 'Allied for Startups et OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
       year: '23 sept. 2025',
       href: 'https://events.openai.com/hacktivateai/',
+    },
+    {
+      title: 'IA Week : l’IA juridique au service des professionnels du droit et des étudiants',
+      subtitle: 'Intervention · Faculté de droit de Grenoble, Université Grenoble Alpes',
+      year: 'sept. 2025',
+      href: 'https://crj.univ-grenoble-alpes.fr/sites/default/files/Mediatheque/Programme-IA-WEEK-version15juillet2025.pdf',
     },
     {
       title: 'Premier rapport sur l’IA dans la justice',
