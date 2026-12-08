@@ -133,7 +133,7 @@ const fr: Content = {
       subtitle: 'DGFiP (Direction générale des Finances publiques)',
       year: '2024–26',
       description:
-        'A piloté la doctrine nationale d’usage de l’IA, qui couvre 93 000 agents, et un pilote d’IA générative souveraine auprès de 3 000 utilisateurs ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
+        'Tech lead IA générative : développement et déploiement de LLM sur une infrastructure souveraine interne, pilotés auprès de 3 000 utilisateurs. A aussi piloté la doctrine nationale d’usage de l’IA, qui couvre 93 000 agents, avec les métiers, la sécurité et le juridique ; représentante de la France au groupe de travail EU Fiscalis sur l’IA générative.',
     },
     {
       title: 'Experte évaluatrice',
