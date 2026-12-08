@@ -1,5 +1,5 @@
 import type { Content } from './types'
-import { GOVLLM_STARS } from '@/data/site'
+import { GOVLLM_STARS } from '../data/site'
 
 const en: Content = {
   lang: 'en',

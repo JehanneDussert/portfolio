@@ -4,6 +4,8 @@ import { fileURLToPath, URL } from 'node:url'
 import { writeFileSync } from 'node:fs'
 import { legacyRedirects } from './src/data/redirects'
 import { DEFAULT_LANG, LANGS, SITE_URL, pathFor, sections, type SectionKey } from './src/data/site'
+import en from './src/content/en'
+import type { ListItem, ProjectSheet } from './src/content/types'
 
 // Day of the build, shared by the prerender and the client bundle so both list the same upcoming talks.
 const buildDate = new Date().toISOString().slice(0, 10)
@@ -50,6 +52,65 @@ ${urls.join('\n')}
   writeFileSync('dist/sitemap.xml', xml)
 }
 
+// dist/llms.txt (https://llmstxt.org): the whole site as plain Markdown, for AI assistants and crawlers
+// that read one file rather than following links. Built from the English content, so it never drifts.
+function writeLlmsTxt() {
+  const abs = (href: string) => (href.startsWith('/') ? SITE_URL + href : href)
+  const link = (label: string, href?: string) => (href ? `[${label}](${abs(href)})` : label)
+  const row = (i: ListItem) =>
+    `- **${link(i.title, i.href)}**, ${i.subtitle} (${i.year})` +
+    (i.description ? `: ${i.description}` : '') +
+    (i.points?.length ? '\n' + i.points.map((p) => `  - ${p}`).join('\n') : '')
+  const sheet = (key: 'govllm' | 'underlaid', p: ProjectSheet) =>
+    [
+      `### ${link(p.title, pathFor('en', key))}`,
+      `${p.tag}. ${p.lede}`,
+      `- Problem: ${p.problem}`,
+      `- Approach: ${p.approach}`,
+      ...p.also.map((a) => `- ${link(a.key, a.href)}: ${a.text}`),
+      `- Links: ${p.buttons.map((b) => link(b.label, b.href)).join(' · ')}`,
+    ].join('\n')
+  const today = (i: ListItem) => !i.date || i.date < buildDate
+  const txt = `# ${en.person.name}
+
+> ${en.person.intro}
+
+${en.organisers.bio.text}
+
+Profiles: ${en.person.links.map((l) => link(l.label, l.href)).join(' · ')}
+
+French version of the site: ${SITE_URL}/fr
+
+## Projects
+
+${sheet('govllm', en.govllm)}
+
+${sheet('underlaid', en.underlaid)}
+
+## Path
+
+${en.path.map(row).join('\n')}
+
+### Education
+
+${en.education.map(row).join('\n')}
+
+## Talks & writing
+
+${en.talks.filter(today).map(row).join('\n')}
+
+## For event organisers
+
+${en.organisers.facts.map((f) => `- ${f.label}: ${f.text}`).join('\n')}
+- Contact: ${en.organisers.contact.email}
+
+## Pages
+
+${[null, ...sections.map((s) => s.key)].map((k) => `- ${SITE_URL}${k ? pathFor('en', k) : '/'}`).join('\n')}
+`
+  writeFileSync('dist/llms.txt', txt)
+}
+
 export default defineConfig({
   define: { __BUILD_DATE__: JSON.stringify(buildDate), __GOVLLM_STARS__: JSON.stringify(stars) },
   // @ts-ignore — vite-ssg options
@@ -60,7 +121,10 @@ export default defineConfig({
     dirStyle: 'nested',
     // Static routes only (vite-ssg's default), minus the old URLs: they are 301s in vercel.json.
     includedRoutes: (paths: string[]) => paths.filter((p) => !/[:*]/.test(p) && !redirected.has(p)),
-    onFinished: writeSitemap,
+    onFinished: () => {
+      writeSitemap()
+      writeLlmsTxt()
+    },
   },
   plugins: [vue()],
   resolve: {
