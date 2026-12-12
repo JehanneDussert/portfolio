@@ -212,6 +212,12 @@ const en: Content = {
       href: 'https://www.un.org/global-dialogue-ai-governance/en/inputs',
     },
     {
+      title: 'Tech & Finance: innovation at the heart of everyday life',
+      subtitle: 'Round table · La Tech pour Toutes, École 42 Paris',
+      year: 'Nov 2025',
+      href: 'https://www.lemondeinformatique.fr/applications-developpement/2025-11-17-avec-la-tech-pour-toutes-l-ecole-42-renouvelle-son-soutien-a-la-mixite-it',
+    },
+    {
       title: 'Hacktivate AI',
       subtitle: 'Allied for Startups and OpenAI · participant, pitched my team’s proposals · Brussels',
       year: '23 Sep 2025',
@@ -234,6 +240,12 @@ const en: Content = {
       subtitle: 'Fiction · Flaash n°4, AI issue',
       year: 'Autumn 2024',
       href: 'https://www.flaash.fr/numeros/004-ia',
+    },
+    {
+      title: 'Videoconferencing and the right to a fair trial: European opinions',
+      subtitle: 'Article · Cyberjustice blog, University of Strasbourg',
+      year: 'Sep 2019',
+      href: 'https://cyberjustice.blog/2019/09/08/visioconference-et-droit-au-proces-equitable-avis-europeens-1-2/',
     },
   ],
   organisers: {
