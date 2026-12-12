@@ -250,6 +250,12 @@ const fr: Content = {
       href: 'https://radio.amicus-curiae.net/podcast/et-si-les-femmes-etaient-lavenir-de-la-tech/',
     },
     {
+      title: 'Portrait d’une juriste augmentée : droit, code et criminologie',
+      subtitle: 'Podcast · Outside The Lex',
+      year: 'févr. 2021',
+      href: 'https://www.deezer.com/episode/277764362',
+    },
+    {
       title: 'Inventaire des bonnes pratiques pour les systèmes algorithmiques dans les services publics',
       subtitle: 'Rapport · Laboratoire de cyberjustice, Université de Montréal',
       year: 'juil. 2019',
