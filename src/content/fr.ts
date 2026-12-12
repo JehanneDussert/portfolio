@@ -81,6 +81,7 @@ const fr: Content = {
     also: [
       { key: '62 %', text: 'des quartiers très exposés de Seine-Saint-Denis comptent parmi ceux qui ont le moins de ressources' },
       { key: '1 sur 3', text: 'hypothèse vérifiée : les services publics sont plus loin des quartiers qui ont le plus de ressources' },
+      { key: 'data.gouv.fr', text: 'référencé comme réutilisation des données publiques, oct. 2026', href: 'https://www.data.gouv.fr/reuses/underlaid-cadre-de-vie-et-acces-aux-lieux-du-quotidien-quartier-par-quartier' },
     ],
     buttons: [
       { label: 'Voir la carte', href: 'https://underlaid.fr', primary: true },
@@ -213,6 +214,12 @@ const fr: Content = {
       href: 'https://www.un.org/global-dialogue-ai-governance/en/inputs',
     },
     {
+      title: 'Tech & Finance : l’innovation au cœur du quotidien',
+      subtitle: 'Table ronde · La Tech pour Toutes, École 42 Paris',
+      year: 'nov. 2025',
+      href: 'https://www.lemondeinformatique.fr/applications-developpement/2025-11-17-avec-la-tech-pour-toutes-l-ecole-42-renouvelle-son-soutien-a-la-mixite-it',
+    },
+    {
       title: 'Hacktivate AI',
       subtitle: 'Allied for Startups et OpenAI · participante, a pitché les propositions de son équipe · Bruxelles',
       year: '23 sept. 2025',
@@ -234,7 +241,25 @@ const fr: Content = {
       title: 'Le journal de Mia, 2042–2048',
       subtitle: 'Fiction · Flaash n°4, numéro IA',
       year: 'automne 2024',
-      href: 'https://www.lalibrairiedesfables.fr/livre/23946623-flaash-n04-ia-automne-2024-la-revue-culturelle-et-technique-d-anticipation-lilia-hassaine-luc-julia-nicolas-gaudemet-ariel-kyrou-flaash',
+      href: 'https://www.flaash.fr/numeros/004-ia',
+    },
+    {
+      title: 'Et si les femmes étaient l’avenir de la tech ?',
+      subtitle: 'Radio · Les Temps électriques, Amicus Radio',
+      year: 'mars 2023',
+      href: 'https://radio.amicus-curiae.net/podcast/et-si-les-femmes-etaient-lavenir-de-la-tech/',
+    },
+    {
+      title: 'Portrait d’une juriste augmentée : droit, code et criminologie',
+      subtitle: 'Podcast · Outside The Lex',
+      year: 'févr. 2021',
+      href: 'https://www.deezer.com/episode/277764362',
+    },
+    {
+      title: 'Inventaire des bonnes pratiques pour les systèmes algorithmiques dans les services publics',
+      subtitle: 'Rapport · Laboratoire de cyberjustice, Université de Montréal',
+      year: 'juil. 2019',
+      href: 'https://www.cyberjustice.ca/2019/07/24/mise-en-place-de-systemes-algorithmiques-en-vue-dameliorer-la-fourniture-de-services-aux-citoyens-le-laboratoire-devoile-son-inventaire-des-bonnes-pratiques-les-plus-repandues/',
     },
   ],
   organisers: {
