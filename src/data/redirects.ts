@@ -17,4 +17,7 @@ export const legacyRedirects: { from: string; to: string }[] = [
   { from: '/en/govllm', to: '/govllm' },
   { from: '/en/path', to: '/path' },
   { from: '/en/talks', to: '/talks' },
+  // Writing section of the previous site, removed in Oct 2026 (articles were loaded from Supabase)
+  { from: '/writing', to: '/talks' },
+  { from: '/writing/:slug(.*)', to: '/talks' },
 ]

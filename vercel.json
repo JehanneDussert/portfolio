@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/parcours",
@@ -49,12 +50,16 @@
       "source": "/en/talks",
       "destination": "/talks",
       "statusCode": 301
-    }
-  ],
-  "rewrites": [
+    },
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/writing",
+      "destination": "/talks",
+      "statusCode": 301
+    },
+    {
+      "source": "/writing/:slug*",
+      "destination": "/talks",
+      "statusCode": 301
     }
   ]
 }
