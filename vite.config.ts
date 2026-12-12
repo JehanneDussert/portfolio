@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { fileURLToPath, URL } from 'node:url'
-import { writeFileSync } from 'node:fs'
+import { copyFileSync, writeFileSync } from 'node:fs'
 import { legacyRedirects } from './src/data/redirects'
 import { DEFAULT_LANG, LANGS, SITE_URL, pathFor, sections, type SectionKey } from './src/data/site'
 import en from './src/content/en'
@@ -117,13 +117,16 @@ export default defineConfig({
   ssgOptions: {
     script: 'async',
     formatting: 'minify',
-    // /govllm → dist/govllm/index.html, served as-is by Vercel before the SPA rewrite
+    // /govllm → dist/govllm/index.html, served as-is by Vercel
     dirStyle: 'nested',
     // Static routes only (vite-ssg's default), minus the old URLs: they are 301s in vercel.json.
     includedRoutes: (paths: string[]) => paths.filter((p) => !/[:*]/.test(p) && !redirected.has(p)),
     onFinished: () => {
       writeSitemap()
       writeLlmsTxt()
+      // Unknown URLs get a real 404 (Vercel serves dist/404.html with that status) instead of the
+      // home page with a 200, which Google reported as duplicate pages. The router then shows home.
+      copyFileSync('dist/index.html', 'dist/404.html')
     },
   },
   plugins: [vue()],
