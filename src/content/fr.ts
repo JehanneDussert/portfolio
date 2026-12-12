@@ -244,6 +244,12 @@ const fr: Content = {
       href: 'https://www.flaash.fr/numeros/004-ia',
     },
     {
+      title: 'Et si les femmes étaient l’avenir de la tech ?',
+      subtitle: 'Radio · Les Temps électriques, Amicus Radio',
+      year: 'mars 2023',
+      href: 'https://radio.amicus-curiae.net/podcast/et-si-les-femmes-etaient-lavenir-de-la-tech/',
+    },
+    {
       title: 'Inventaire des bonnes pratiques pour les systèmes algorithmiques dans les services publics',
       subtitle: 'Rapport · Laboratoire de cyberjustice, Université de Montréal',
       year: 'juil. 2019',
