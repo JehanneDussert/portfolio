@@ -242,10 +242,10 @@ const en: Content = {
       href: 'https://www.flaash.fr/numeros/004-ia',
     },
     {
-      title: 'Videoconferencing and the right to a fair trial: European opinions',
-      subtitle: 'Article · Cyberjustice blog, University of Strasbourg',
-      year: 'Sep 2019',
-      href: 'https://cyberjustice.blog/2019/09/08/visioconference-et-droit-au-proces-equitable-avis-europeens-1-2/',
+      title: 'Inventory of best practices for algorithmic systems in public services',
+      subtitle: 'Report · Cyberjustice Laboratory, Université de Montréal',
+      year: 'Jul 2019',
+      href: 'https://www.cyberjustice.ca/2019/07/24/mise-en-place-de-systemes-algorithmiques-en-vue-dameliorer-la-fourniture-de-services-aux-citoyens-le-laboratoire-devoile-son-inventaire-des-bonnes-pratiques-les-plus-repandues/',
     },
   ],
   organisers: {

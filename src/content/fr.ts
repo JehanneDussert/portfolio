@@ -244,10 +244,10 @@ const fr: Content = {
       href: 'https://www.flaash.fr/numeros/004-ia',
     },
     {
-      title: 'Visioconférence et droit au procès équitable : avis européens',
-      subtitle: 'Article · Blog Cyberjustice, Université de Strasbourg',
-      year: 'sept. 2019',
-      href: 'https://cyberjustice.blog/2019/09/08/visioconference-et-droit-au-proces-equitable-avis-europeens-1-2/',
+      title: 'Inventaire des bonnes pratiques pour les systèmes algorithmiques dans les services publics',
+      subtitle: 'Rapport · Laboratoire de cyberjustice, Université de Montréal',
+      year: 'juil. 2019',
+      href: 'https://www.cyberjustice.ca/2019/07/24/mise-en-place-de-systemes-algorithmiques-en-vue-dameliorer-la-fourniture-de-services-aux-citoyens-le-laboratoire-devoile-son-inventaire-des-bonnes-pratiques-les-plus-repandues/',
     },
   ],
   organisers: {
