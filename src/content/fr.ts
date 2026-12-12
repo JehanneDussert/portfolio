@@ -81,6 +81,7 @@ const fr: Content = {
     also: [
       { key: '62 %', text: 'des quartiers très exposés de Seine-Saint-Denis comptent parmi ceux qui ont le moins de ressources' },
       { key: '1 sur 3', text: 'hypothèse vérifiée : les services publics sont plus loin des quartiers qui ont le plus de ressources' },
+      { key: 'data.gouv.fr', text: 'référencé comme réutilisation des données publiques, oct. 2026', href: 'https://www.data.gouv.fr/reuses/underlaid-cadre-de-vie-et-acces-aux-lieux-du-quotidien-quartier-par-quartier' },
     ],
     buttons: [
       { label: 'Voir la carte', href: 'https://underlaid.fr', primary: true },
@@ -234,7 +235,7 @@ const fr: Content = {
       title: 'Le journal de Mia, 2042–2048',
       subtitle: 'Fiction · Flaash n°4, numéro IA',
       year: 'automne 2024',
-      href: 'https://www.lalibrairiedesfables.fr/livre/23946623-flaash-n04-ia-automne-2024-la-revue-culturelle-et-technique-d-anticipation-lilia-hassaine-luc-julia-nicolas-gaudemet-ariel-kyrou-flaash',
+      href: 'https://www.flaash.fr/numeros/004-ia',
     },
   ],
   organisers: {

@@ -79,6 +79,7 @@ const en: Content = {
     also: [
       { key: '62%', text: 'of highly exposed neighbourhoods in Seine-Saint-Denis are among those with the fewest resources' },
       { key: '1 of 3', text: 'hypotheses held: public services are farther from the neighbourhoods with the most resources' },
+      { key: 'data.gouv.fr', text: 'listed as a reuse of French open data, Oct 2026', href: 'https://www.data.gouv.fr/reuses/underlaid-cadre-de-vie-et-acces-aux-lieux-du-quotidien-quartier-par-quartier' },
     ],
     buttons: [
       { label: 'Open the map', href: 'https://underlaid.fr', primary: true },
@@ -232,7 +233,7 @@ const en: Content = {
       title: 'The diary of Mia, 2042–2048',
       subtitle: 'Fiction · Flaash n°4, AI issue',
       year: 'Autumn 2024',
-      href: 'https://www.lalibrairiedesfables.fr/livre/23946623-flaash-n04-ia-automne-2024-la-revue-culturelle-et-technique-d-anticipation-lilia-hassaine-luc-julia-nicolas-gaudemet-ariel-kyrou-flaash',
+      href: 'https://www.flaash.fr/numeros/004-ia',
     },
   ],
   organisers: {
