@@ -140,7 +140,7 @@ const personLd = {
   jobTitle: 'Group AI Governance Lead',
   worksFor: { '@type': 'Organization', name: 'AXA Group Operations' },
   description:
-    'Trained in law and computer science. Group AI Governance Lead at AXA Group Operations; author of GovLLM, an open-source runtime governance framework for LLMs.',
+    'Trained in law and computer science. Group AI Governance Lead at AXA Group Operations; author of GovLLM, an open-source project that scores LLM responses against governance rules and measures whether LLM judges can be trusted.',
   identifier: { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0009-0008-3247-2180' },
   knowsAbout: ['AI governance', 'Policy-as-code', 'Agentic AI', 'EU AI Act', 'LLM evaluation', 'Cyberjustice'],
   sameAs: [

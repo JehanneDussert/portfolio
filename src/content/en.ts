@@ -50,7 +50,7 @@ const en: Content = {
       short: 'GovLLM',
       title: 'GovLLM — Jehanne Dussert',
       description:
-        'Legal requirements become rules a machine can check. An AI system declared compliant once, at launch, keeps changing; GovLLM checks every response against those rules, while it runs.',
+        'Legal requirements become rules a machine can check. GovLLM uses AI models as judges to score responses against those rules over time, and measures whether the judges themselves can be trusted.',
     },
     path: {
       label: 'Path',
@@ -93,12 +93,13 @@ const en: Content = {
     tag: 'Open-source research · 2026',
     title: 'GovLLM',
     headline: 'Policy-as-code',
-    lede: 'Legal requirements become rules a machine can check. An AI system declared compliant once, at launch, keeps changing; GovLLM checks every response against those rules, while it runs.',
+    lede: 'Legal requirements become rules a machine can check. GovLLM uses AI models as judges to score responses against those rules over time, and measures whether the judges themselves can be trusted.',
     problem:
       'How do you justify a model choice six months after go-live? One-off benchmarks cannot answer, and the AI models used as judges have biases of their own.',
     approach:
-      'Governance by design: each use case gets a profile written as code, up to 14 criteria mapped to the AI Act, GDPR and ANSSI. Small local models judge every output against it, and each request goes to the model that meets its rules.',
+      'Each use case gets a profile written as code, with indicators aligned with the AI Act, GDPR and ANSSI. Small local models score the responses. A Python library compares these judges with human annotations and abstains when a judge is not reliable enough. The scores are indicators, not proof of compliance.',
     also: [
+      { key: 'PyPI', text: 'Python library, version 0.1.0, December 2026', href: 'https://pypi.org/project/govllm/' },
       { key: 'OECD.AI', text: 'listed in the Catalogue of Tools and Metrics, June 2026', href: 'https://oecd.ai/en/catalogue/tools/govllm' },
       { key: 'Interoperable Europe', text: 'featured in the European Commission’s EUPL collection, June 2026', href: 'https://interoperable-europe.ec.europa.eu/node/734444' },
       { key: 'arXiv', text: 'preprint “Who judges the judges?”, May 2026', href: 'https://arxiv.org/abs/2605.24737' },
@@ -113,6 +114,7 @@ const en: Content = {
     ],
     buttons: [
       { label: 'Code', href: 'https://github.com/JehanneDussert/govllm', primary: true },
+      { label: 'Library', href: 'https://pypi.org/project/govllm/' },
       { label: 'Preprint', href: 'https://arxiv.org/abs/2605.24737' },
       { label: 'Dataset', href: 'https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus' },
       { label: 'Cite', href: 'https://doi.org/10.5281/zenodo.24903179' },
