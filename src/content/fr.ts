@@ -52,7 +52,7 @@ const fr: Content = {
       short: 'GovLLM',
       title: 'GovLLM — Jehanne Dussert',
       description:
-        'Les exigences juridiques deviennent des règles qu’une machine peut vérifier. Un système d’IA déclaré conforme une fois, au lancement, continue d’évoluer ; GovLLM contrôle chaque réponse au regard de ces règles, en continu.',
+        'Les exigences juridiques deviennent des règles qu’une machine peut vérifier. GovLLM utilise des modèles d’IA comme juges pour évaluer les réponses au regard de ces règles, dans la durée, et mesure si ces juges sont eux-mêmes fiables.',
     },
     path: {
       label: 'Parcours',
@@ -95,12 +95,13 @@ const fr: Content = {
     tag: 'Recherche open source · 2026',
     title: 'GovLLM',
     headline: 'Policy-as-code',
-    lede: 'Les exigences juridiques deviennent des règles qu’une machine peut vérifier. Un système d’IA déclaré conforme une fois, au lancement, continue d’évoluer ; GovLLM contrôle chaque réponse au regard de ces règles, en continu.',
+    lede: 'Les exigences juridiques deviennent des règles qu’une machine peut vérifier. GovLLM utilise des modèles d’IA comme juges pour évaluer les réponses au regard de ces règles, dans la durée, et mesure si ces juges sont eux-mêmes fiables.',
     problem:
       'Comment justifier le choix d’un modèle six mois après sa mise en production ? Un test ponctuel ne suffit pas, et les modèles d’IA utilisés comme juges ont leurs propres biais.',
     approach:
-      'Gouvernance dès la conception : chaque cas d’usage reçoit un profil écrit en code, jusqu’à 14 critères rattachés à l’AI Act, au RGPD et aux exigences de l’ANSSI. De petits modèles locaux évaluent chaque réponse au regard de ce profil, et chaque requête part vers le modèle qui en respecte les règles.',
+      'Chaque cas d’usage reçoit un profil écrit en code, avec des indicateurs alignés sur l’AI Act, le RGPD et l’ANSSI. De petits modèles locaux évaluent les réponses. Une bibliothèque Python compare ces juges à des annotations humaines et s’abstient quand un juge n’est pas assez fiable. Les scores sont des indicateurs, pas une preuve de conformité.',
     also: [
+      { key: 'PyPI', text: 'bibliothèque Python, version 0.1.0, décembre 2026', href: 'https://pypi.org/project/govllm/' },
       { key: 'OECD.AI', text: 'référencé dans le catalogue d’outils et de métriques de l’OCDE, juin 2026', href: 'https://oecd.ai/en/catalogue/tools/govllm' },
       { key: 'Interoperable Europe', text: 'mis en avant dans la collection EUPL de la Commission européenne, juin 2026', href: 'https://interoperable-europe.ec.europa.eu/node/734444' },
       { key: 'arXiv', text: 'prépublication « Who judges the judges? », mai 2026', href: 'https://arxiv.org/abs/2605.24737' },
@@ -115,6 +116,7 @@ const fr: Content = {
     ],
     buttons: [
       { label: 'Code', href: 'https://github.com/JehanneDussert/govllm', primary: true },
+      { label: 'Bibliothèque', href: 'https://pypi.org/project/govllm/' },
       { label: 'Prépublication', href: 'https://arxiv.org/abs/2605.24737' },
       { label: 'Jeu de données', href: 'https://huggingface.co/datasets/JehanneDussert/govllm-compliance-corpus' },
       { label: 'Citer', href: 'https://doi.org/10.5281/zenodo.24903179' },
